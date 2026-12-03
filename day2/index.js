@@ -1,11 +1,12 @@
 import express, { json } from "express"
-import route from "./route/userroute.js"
+// import route from "./route/userroute1.js"
+import route1 from "./route/userroute1.js"
 const app=express()
 
 
-const port=8000
+const port=8001
 app.use(json())
-app.use('/user',route)
+app.use('/',route1)
 
 app.get("/",(req,res)=>{
     res.send("welcome to the class")
